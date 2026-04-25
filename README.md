@@ -1,6 +1,6 @@
 # Visualisation des Fuites de Données (Cybersécurité)
 
-**Auteurs :** Dwyane Dufrenot et Thierry Huang
+**Auteurs :** Dwyane DUFRENOT, Thierry HUANG, Alban DU COUEDIC DE KERGOALER et Arthur LACAMPAGNE
 **Option choisie :** Option 1 (D3.js)
 
 ## Description du projet
