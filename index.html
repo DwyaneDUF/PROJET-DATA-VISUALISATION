@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tableau de Bord - Dufrenot & Huang</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+    <div class="gradient-bg"></div>
+
+    <div class="dashboard-container">
+        <header>
+            <h1>Fuites de Données</h1>
+            <p>Analyse par secteur d'activité (2025-2026)</p>
+        </header>
+        <div class="card">
+            <div id="chart-container"></div>
+        </div>
+    </div>
+    <div id="tooltip" class="hidden">
+        <p><span id="value"></span> incidents majeurs</p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

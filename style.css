@@ -1,0 +1,102 @@
+body {
+    font-family: 'Rajdhani', sans-serif;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    overflow: hidden; /* Empêche les barres de défilement dues à l'animation du fond */
+    min-height: 100vh;
+}
+
+/* L'arrière-plan animé façon "PlayStation" */
+.gradient-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1; /* Place le fond derrière le contenu */
+    /* Mélange de Violet sombre, Bleu nuit et Rouge sombre */
+    background: linear-gradient(-45deg, #0f0c29, #302b63, #24243e, #4d0a15);
+    background-size: 400% 400%;
+    animation: gradientFlow 15s ease infinite;
+}
+
+@keyframes gradientFlow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.dashboard-container {
+    max-width: 900px;
+    width: 100%;
+    z-index: 1; /* S'assure que le contenu est au-dessus du fond */
+    position: relative;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h1 {
+    color: #fff;
+    font-size: 36px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 5px;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+header p {
+    color: #aeb9e1;
+    font-size: 18px;
+    margin-top: 0;
+}
+
+.card {
+    background-color: rgba(13, 17, 23, 0.7); /* Fond de carte semi-transparent */
+    border: 1px solid rgba(110, 118, 129, 0.3);
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(5px); /* Effet de flou derrière la carte */
+    display: flex;
+    justify-content: center;
+}
+
+/* Le style des barres est maintenant géré par D3.js (script.js) pour les couleurs */
+.bar {
+    cursor: pointer;
+    transition: filter 0.3s, opacity 0.2s;
+}
+
+.bar:hover {
+    filter: brightness(1.3) drop-shadow(0 0 10px rgba(255, 255, 255, 0.7));
+}
+
+.axis-label {
+    font-size: 16px;
+    font-weight: 600;
+    fill: #fff;
+}
+
+/* Tooltip assorti au thème Violet/Rouge */
+#tooltip {
+    position: absolute;
+    background-color: #0d1117;
+    color: #fff;
+    padding: 12px;
+    border: 2px solid #a855f7;
+    border-radius: 8px;
+    pointer-events: none;
+    font-size: 16px;
+    font-weight: 600;
+    box-shadow: 0 0 15px rgba(168, 85, 247, 0.5);
+    z-index: 9999;
+}
+
+.hidden {
+    display: none;
+}
